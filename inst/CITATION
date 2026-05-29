@@ -1,0 +1,16 @@
+citHeader("To cite ModLR in publications, use:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "ModLR: Moderated Regression and Model Comparison",
+  author = c(
+    person(
+      given = "Ahmad",
+      family = "Daryanto",
+      email = "ahdar_2000@yahoo.com",
+      role = c("aut", "cre")
+    )
+  ),
+  year = "2026",
+  note = "R package version 0.1.20"
+)
